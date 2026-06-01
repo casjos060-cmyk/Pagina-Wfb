@@ -1,0 +1,711 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<div id="sfc3t7gdl8k2gh5yh3n7yw4zynlbdp18e86"></div><script type="text/javascript" src="https://counter1.optistats.ovh/private/counter.js?c=3t7gdl8k2gh5yh3n7yw4zynlbdp18e86&down=async" async></script><noscript><a href="https://www.contadorvisitasgratis.com" title="contador de visitas para blogger"><img src="https://counter1.optistats.ovh/private/contadorvisitasgratis.php?c=3t7gdl8k2gh5yh3n7yw4zynlbdp18e86" border="0" title="contador de visitas para blogger" alt="contador de visitas para blogger"></a></noscript>
+<title>El Arte del Café</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f6eee7;
+    color:#4b2e2e;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(255,255,255,0.38), rgba(255,255,255,0.38)),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    padding:30px;
+}
+
+/* ========================= */
+/* NAV */
+/* ========================= */
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:70px;
+}
+
+nav a{
+    text-decoration:none;
+    background:rgba(111,75,62,0.92);
+    color:white;
+    padding:15px 32px;
+    border-radius:40px;
+    transition:0.3s;
+    font-size:16px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.18);
+}
+
+nav a:hover{
+    background:#c08a64;
+    transform:translateY(-4px);
+}
+
+/* ========================= */
+/* TITULO */
+/* ========================= */
+
+.titulo{
+    text-align:center;
+    margin-top:60px;
+}
+
+.titulo h1{
+    font-size:100px;
+    font-family:'Cormorant Garamond', serif;
+    color:#3f2418;
+    text-shadow:2px 2px 10px rgba(255,255,255,0.5);
+}
+
+.titulo h2{
+    font-size:34px;
+    margin-top:10px;
+    font-weight:400;
+}
+
+/* ========================= */
+/* DESCRIPCIÓN */
+/* ========================= */
+
+.descripcion{
+    width:80%;
+    margin:auto;
+    margin-top:40px;
+    background:rgba(255,255,255,0.82);
+    backdrop-filter:blur(6px);
+    padding:45px;
+    border-radius:35px;
+    font-size:22px;
+    line-height:1.9;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ========================= */
+/* SECCIONES */
+/* ========================= */
+
+section{
+    padding:100px 10%;
+    text-align:center;
+}
+
+section h2{
+    font-size:65px;
+    margin-bottom:35px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+/* ========================= */
+/* HISTORIA */
+/* ========================= */
+
+#historia{
+    background:
+    linear-gradient(rgba(255,248,242,0.72), rgba(255,248,242,0.72)),
+    url('https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.historia-box{
+    background:rgba(255,255,255,0.84);
+    backdrop-filter:blur(6px);
+    padding:50px;
+    border-radius:35px;
+    font-size:22px;
+    line-height:1.9;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ========================= */
+/* MENU */
+/* ========================= */
+
+#menu{
+    background:
+    linear-gradient(rgba(247,239,231,0.78), rgba(247,239,231,0.78)),
+    url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.menu-contenedor{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.menu-item{
+    background:rgba(255,255,255,0.88);
+    backdrop-filter:blur(5px);
+    border-radius:30px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.menu-item:hover{
+    transform:translateY(-10px);
+}
+
+.menu-item img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.menu-info{
+    padding:25px;
+}
+
+.menu-info h3{
+    margin-bottom:15px;
+    font-size:28px;
+    color:#6f4b3e;
+}
+
+.menu-info p{
+    margin:8px 0;
+    font-size:18px;
+}
+
+/* ========================= */
+/* PROMOCION */
+/* ========================= */
+
+#promocion{
+    background:
+    linear-gradient(rgba(111,75,62,0.65), rgba(111,75,62,0.65)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+}
+
+.promocion-box{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(8px);
+    border-radius:40px;
+    padding:60px;
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+.promocion-box h2{
+    color:white;
+}
+
+.boton-promocion{
+    margin-top:25px;
+    display:inline-block;
+    background:white;
+    color:#6f4b3e;
+    padding:18px 40px;
+    border-radius:40px;
+    font-size:24px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.boton-promocion:hover{
+    transform:scale(1.05);
+}
+
+/* ========================= */
+/* SERVICIOS */
+/* ========================= */
+
+#servicios{
+    background:
+    linear-gradient(rgba(248,241,232,0.55), rgba(248,241,232,0.55)),
+    url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.servicios-contenedor{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.servicio{
+    padding:45px;
+    border-radius:35px;
+    color:#4b2e2e;
+    transition:0.4s;
+    backdrop-filter:blur(5px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    border:1px solid rgba(255,255,255,0.35);
+}
+
+.servicio:hover{
+    transform:translateY(-10px);
+}
+
+.servicio1{
+    background:
+    linear-gradient(rgba(255,248,242,0.82), rgba(255,248,242,0.82)),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+.servicio2{
+    background:
+    linear-gradient(rgba(250,243,235,0.82), rgba(250,243,235,0.82)),
+    url('https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+#servicios{
+    background:
+    linear-gradient(rgba(248,241,232,0.55), rgba(248,241,232,0.55)),
+    url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.servicio3{
+    background:
+    linear-gradient(rgba(245,236,228,0.82), rgba(245,236,228,0.82)),
+    url('https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+.servicio h3{
+    font-size:30px;
+    margin-bottom:15px;
+    color:#5b3928;
+}
+
+.servicio p{
+    font-size:18px;
+    line-height:1.8;
+}
+details{
+    margin-top:15px;
+}
+
+summary{
+    cursor:pointer;
+    font-weight:bold;
+    font-size:18px;
+    color:#6f4b3e;
+}
+
+details img{
+    width:100%;
+    max-width:220px;
+    border-radius:15px;
+    margin-top:15px;
+}
+/* ========================= */
+/* HORARIO */
+/* ========================= */
+
+#horario{
+    background:
+    linear-gradient(rgba(255,248,242,0.52), rgba(255,248,242,0.52)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.horario-box{
+    width:75%;
+    margin:auto;
+    padding:60px;
+    border-radius:40px;
+    background:rgba(255,255,255,0.80);
+    backdrop-filter:blur(8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.horario-box h3{
+    font-size:38px;
+    margin-bottom:20px;
+    color:#6f4b3e;
+}
+
+.horario-box p{
+    font-size:24px;
+    line-height:2;
+}
+
+/* ========================= */
+/* CONTACTO */
+/* ========================= */
+
+#contacto{
+    background:
+    linear-gradient(rgba(250,245,240,0.55), rgba(250,245,240,0.55)),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1470&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.contacto-box{
+    width:75%;
+    margin:auto;
+    padding:55px;
+    border-radius:40px;
+    background:rgba(255,255,255,0.82);
+    backdrop-filter:blur(7px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    font-size:22px;
+    line-height:2;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    background:#4b2e2e;
+    color:white;
+    text-align:center;
+    padding:35px;
+    font-size:18px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+.btn-whatsapp{
+background:#25D366;
+color:white;
+text-decoration:none;
+padding:12px 25px;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+display:inline-block;
+margin-top:15px;
+transition:0.3s;
+}
+
+.btn-whatsapp:hover{
+background:#1ebe5d;
+transform:scale(1.05);
+}
+.titulo-horario{
+font-size:70px;
+color:#3f2418;
+margin-bottom:5px;
+}
+
+.subtitulo-horario{
+font-size:28px;
+color:#1d1d1c;
+margin-bottom:30px;
+}
+
+.fila{
+display:flex;
+justify-content:space-between;
+padding:20px;
+border-bottom:1px solid #d8c8bc;
+font-size:24px;
+}
+
+.fila span:first-child{
+font-weight:bold;
+color:#b3836b;
+}
+
+.mensaje-horario{
+text-align:center;
+margin-top:25px;
+font-size:22px;
+color:#b38b6d;
+}
+
+
+.botones-menu{
+text-align:center;
+margin-top:30px;
+
+}
+
+.btn-menu{
+display:inline-block;
+background:#6f4b3e;
+color:white;
+text-decoration:none;
+padding:15px 30px;
+margin:10px;
+border-radius:40px;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn-menu:hover{
+background:#c08a64;
+transform:translateY(-4px);
+}
+@media(max-width:768px){
+
+.titulo h1{
+    font-size:60px;
+}
+
+.titulo h2{
+    font-size:25px;
+}
+
+.descripcion{
+    width:95%;
+    font-size:18px;
+}
+
+.contacto-box,
+.horario-box{
+    width:95%;
+}
+
+section h2{
+    font-size:45px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header id="inicio">
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#historia">Nuestra Historia</a>
+<a href="#menu">Menú</a>
+<a href="#promocion">Promoción</a>
+<a href="#servicios">Servicios</a>
+<a href="#horario">Horario</a>
+<a href="#contacto">Contáctanos</a>
+</nav>
+
+<div class="titulo">
+
+<h1>El Arte del Café</h1>
+
+<h2>☕ Cada taza cuenta una historia ☕</h2>
+
+</div>
+
+<div class="descripcion">
+Bienvenidos a El Arte del Café. Nuestra cafetería vintage fue creada para los amantes del café artesanal, los postres y los momentos especiales. Disfruta un ambiente elegante, cálido y acogedor acompañado de sabores únicos preparados con dedicación y pasión.
+</div>
+
+</header>
+
+<section id="historia">
+
+<h2>Nuestra Historia</h2>
+
+<div class="historia-box">
+El Arte del Café nació con la idea de crear un lugar especial donde cada persona pudiera disfrutar de momentos tranquilos acompañados de café de calidad, bebidas frías y deliciosos postres. Inspirados en el estilo vintage, buscamos transmitir elegancia, comodidad y pasión en cada detalle.
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2>Nuestro Menú</h2>
+
+
+<img src="bebidas.jpg" alt="" width="400">
+<img src="postres.jpg" alt="" width="400">
+</div>
+
+</section>
+
+<section id="bebidas">
+
+
+<div class="menu-contenedor">
+
+
+
+
+
+
+<div class="menu-contenedor">
+
+
+
+
+ 
+<section id="promocion">
+
+<div class="promocion-box">
+<h2>✨ Promoción Especial ✨</h2>
+
+<p style="font-size:24px; margin-top:15px;">
+Compra 2 frappes y recibe un postre gratis
+</p>
+
+<div class="boton-promocion">
+¡Aprovecha hoy!
+</div>
+
+
+
+</section>
+
+
+</details>
+
+
+</summary>
+
+<div style="margin-top:25px;">
+
+
+
+</div>
+
+</details>
+
+</div>
+
+</section>
+
+<section id="servicios">
+
+<h2>Servicios</h2>
+
+<div class="servicios-contenedor">
+
+<div class="servicio servicio1">
+<h3>☕ Servicios en Línea</h3>
+
+<p>Realiza pedidos y consulta nuestro menú desde cualquier lugar.</p>
+
+<a href="https://wa.me/50371113432" target="_blank" class="btn-whatsapp">
+📱 Contáctame
+</a>
+
+</div>
+<div class="servicio servicio2">
+<h3>🛵 Servicios a Domicilio</h3>
+
+<p>Llevamos tus bebidas y postres favoritos hasta tu hogar.</p>
+
+<a href="https://wa.me/50377172028" target="_blank" class="btn-whatsapp">
+📦 Pedir a Domicilio
+</a>
+
+</div>
+
+<div class="servicio servicio3">
+<h3>🍰 Atención en Cafetería</h3>
+<p>Disfruta un ambiente cómodo, elegante y acogedor dentro de nuestra cafetería.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="horario">
+
+<h2 class="titulo-horario">☕ HORARIO</h2>
+
+<p class="subtitulo-horario">de nuestra cafetería</p>
+
+<div class="horario-box">
+
+<div class="fila">
+<span>Lunes - Jueves</span>
+<span>7:00 AM - 9:00 PM</span>
+</div>
+
+<div class="fila">
+<span>Viernes - Sábado</span>
+<span>7:00 AM - 11:00 PM</span>
+</div>
+
+<div class="fila">
+<span>Domingo</span>
+<span>8:00 AM - 8:00 PM</span>
+</div>
+
+<p class="mensaje-horario">
+☕ Gracias por visitarnos ☕
+</p>
+
+</div>
+
+</section>
+
+
+
+</section>
+
+<section id="contacto">
+
+<h2>Contáctanos</h2>
+
+<div class="contacto-box">
+
+<p>📞 Teléfono: 71-11-3432</p>
+
+<p>
+📍 Centro Comercial Boulevard Espíritu Santo, kilómetro 20,
+carretera de Oro, distrito de Soyapango, San Salvador Este.
+</p>
+
+<p>☕ El Arte del Café</p>
+
+<p>
+Gracias por visitarnos. Te esperamos para compartir un momento especial.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+☕ El Arte del Café - Cada taza cuenta una historia ☕
+
+</footer>
+</body>
+</html>
